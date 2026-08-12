@@ -1,0 +1,72 @@
+/* ===========================
+   MINUTAS SEMANALES — Design System
+   Inspired by Perle Noir
+   =========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap');
+
+/* ---------- Light Theme ---------- */
+:root[data-theme="light"] {
+  --bg-primary:    #f5f0ed;
+  --bg-secondary:  #ebe3df;
+  --bg-card:       #faf7f5;
+  --bg-hover:      #e8ddd8;
+  --bg-glass:      rgba(245, 240, 237, 0.9);
+
+  --text-main:     #1a0709;
+  --text-muted:    #5c3a3d;
+  --text-light:    #8b6a6d;
+
+  --primary:       #8b1e1e;
+  --primary-hover: #6b1515;
+  --primary-light: rgba(139, 30, 30, 0.08);
+  --primary-border: rgba(139, 30, 30, 0.3);
+
+  --gold:          #b8954a;
+  --gold-light:    #c9a96e;
+
+  --border-color:  rgba(139, 30, 30, 0.15);
+  --border-focus:  #8b1e1e;
+
+  --shadow-sm:  0 2px 8px rgba(26, 7, 9, 0.06);
+  --shadow-md:  0 4px 20px rgba(26, 7, 9, 0.1);
+  --shadow-lg:  0 12px 40px rgba(26, 7, 9, 0.15);
+
+  --radius-sm:   6px;
+  --radius-md:   10px;
+  --radius-lg:   16px;
+  --radius-full: 9999px;
+}
+
+/* ---------- Dark Theme ---------- */
+:root[data-theme="dark"] {
+  --bg-primary:    #0a0c0c;
+  --bg-secondary:  #111414;
+  --bg-card:       #161919;
+  --bg-hover:      #1e2222;
+  --bg-glass:      rgba(10, 12, 12, 0.92);
+
+  --text-main:     #f7f5f6;
+  --text-muted:    #b3a8a9;
+  --text-light:    #6e6465;
+
+  --primary:       #8b1e1e;
+  --primary-hover: #a82424;
+  --primary-light: rgba(139, 30, 30, 0.15);
+  --primary-border: rgba(139, 30, 30, 0.4);
+
+  --gold:          #c9a96e;
+  --gold-light:    #d4bc8e;
+
+  --border-color:  rgba(139, 30, 30, 0.2);
+  --border-focus:  #8b1e1e;
+
+  --shadow-sm:  0 2px 8px rgba(0, 0, 0, 0.4);
+  --shadow-md:  0 4px 20px rgba(0, 0, 0, 0.55);
+  --shadow-lg:  0 12px 40px rgba(0, 0, 0, 0.7);
+
+  --radius-sm:   6px;
+  --radius-md:   10px;
+  --radius-lg:   16px;
+  --radius-full: 9999px;
+}
